@@ -1,0 +1,145 @@
+
+
+body {
+    background-color: rgb(49, 49, 49);
+    margin: 0;
+    padding: 20px;
+}
+
+
+body::before {
+    content: "TABELA PERIÓDICA";
+    display: block;
+    color: #888;
+    font-family: 'Special Elite', monospace;
+    font-size: 14px;
+    margin-bottom: 20px;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+
+table {
+    width: 95%;
+    height: 80vh;
+    margin: auto;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 4px;
+    font-size: 1.1ch;
+}
+
+
+.borda {
+    border: 2px solid;
+    border-radius: 12px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 70ms;
+}
+
+
+.borda:hover {
+    transform: scale(1.4);
+    z-index: 10;
+    box-shadow: 10px 10px 30px currentColor, -10px 10px 30px currentColor, -10px -10px 30px currentColor, 10px -10px 30px currentColor;
+    cursor: pointer;
+}
+
+
+td {
+    width: 4%;
+    height: 5vh;
+}
+
+
+/* Famílias - Cores e Sombras Harmonizadas */
+.nao-metais {
+    background-color: rgb(165, 248, 157);
+    color: rgb(2, 61, 25);
+    border-color: rgb(6, 95, 21);
+    text-shadow: 1px 1px 0px #509e5b;
+}
+
+
+.metais-alcalinos {
+    background-color: rgb(248, 191, 127);
+    color: rgb(61, 33, 2);
+    border-color: rgb(167, 72, 9);
+    text-shadow: 1px 1px 0px #9e7545;
+}
+
+
+.metais-alcalinos-terrosos {
+    background-color: rgb(168, 146, 74);
+    color: rgb(49, 24, 3);
+    border-color: rgb(54, 32, 1);
+    text-shadow: 1px 1px 0px #725c28;
+}
+
+
+.gazes-nobres {
+    background-color: rgb(113, 167, 247);
+    color: rgb(3, 0, 196);
+    border-color: rgb(0, 77, 177);
+    text-shadow: 1px 1px 0px #4d7cc5;
+}
+
+
+.lantanideos {
+    background-color: rgb(247, 132, 132);
+    color: rgb(61, 2, 2);
+    border-color: rgb(114, 3, 12);
+    text-shadow: 1px 1px 0px #9b4d4d;
+}
+
+
+.actinideos {
+    background-color: rgb(94, 255, 247);
+    color: rgb(2, 57, 61);
+    border-color: rgb(3, 92, 114);
+    text-shadow: 1px 1px 0px #3ea8a2;
+}
+
+
+.halogenios {
+    background-color: rgb(147, 255, 192);
+    color: rgb(2, 87, 37);
+    border-color: rgb(7, 167, 79);
+    text-shadow: 1px 1px 0px #429c66;
+}
+
+
+.metais-de-transicao {
+    background-color: rgb(255, 241, 161);
+    color: rgb(31, 29, 21);
+    border-color: rgb(194, 169, 59);
+    text-shadow: 1px 1px 0px #a1955c;
+}
+
+
+.semimetais {
+    background-color: rgb(138, 130, 255);
+    color: rgb(20, 2, 61);
+    border-color: rgb(33, 9, 167);
+    text-shadow: 1px 1px 0px #4f42a1;
+}
+
+
+.outros-metais {
+    background-color: rgb(207, 123, 255);
+    color: rgb(32, 2, 61);
+    border-color: rgb(77, 9, 167);
+    text-shadow: 1px 1px 0px #7b42a1;
+}
+
+
+
+.box {
+    height: 1;
+    border-radius: 12px;
+    text-align: center;
+    font-size: medium;
+}
+
+
